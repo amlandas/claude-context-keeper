@@ -1,0 +1,24 @@
+# Secrets and local config: never commit
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+service-account-key.json
+.claude/settings.local.json
+
+# Test and proof-run output (may contain prompt text)
+sandbox/
+probe/out/
+evidence/raw/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Build output
+dist/

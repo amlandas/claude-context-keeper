@@ -1,0 +1,5 @@
+{
+  "name": "hook-probe",
+  "version": "0.0.1",
+  "description": "Proof-test plugin: records every hook firing to a local file. Not for normal use."
+}

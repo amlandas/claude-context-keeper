@@ -1,0 +1,19 @@
+{
+  "name": "context-keeper",
+  "displayName": "Context Keeper",
+  "version": "0.1.0",
+  "description": "Keeps the detail of long-running Claude conversations in files on your Mac (~/claude-context) and brings the right parts back into context on its own, including right after compaction. Hands-free after install.",
+  "author": {
+    "name": "Amlan Das"
+  },
+  "license": "MIT",
+  "keywords": [
+    "context",
+    "memory",
+    "compaction",
+    "hooks"
+  ],
+  "network": {
+    "hosts": []
+  }
+}

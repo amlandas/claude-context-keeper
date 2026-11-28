@@ -1,0 +1,12 @@
+{
+  "name": "amlandas-context-keeper",
+  "description": "Context Keeper: keeps long-running Claude conversations in files on your Mac and brings the right parts back.",
+  "owner": { "name": "Amlan Das" },
+  "plugins": [
+    {
+      "name": "context-keeper",
+      "source": "./context-keeper",
+      "description": "Captures every session to ~/claude-context and restores the index and current state at startup, on resume and right after compaction. Hands-free after install."
+    }
+  ]
+}
